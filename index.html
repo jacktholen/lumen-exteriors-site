@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumen Exteriors</title>
-<meta name="description" content="Pure-water window cleaning for homes and businesses around Fishers, Indiana and Charleston, South Carolina. Lumen Exteriors.">
+<title>Window Cleaning in Fishers, IN | Lumen Exteriors</title>
+<link rel="canonical" href="https://lumenexteriorsllc.com/">
+<meta name="description" content="Pure-water window cleaning for homes and businesses in Fishers, Carmel, Noblesville, Westfield, Zionsville and nearby. Lumen Exteriors.">
 <link rel="icon" type="image/png" href="work/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1046,6 +1047,47 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
 .extras p{color:var(--muted)}
 .extras .x1 p{color:rgba(255,255,255,.82)}
 @media (max-width:520px){.extras article{grid-template-columns:1fr}.extras .grade{justify-self:start}}
+
+/* location pages: their own header and color theme */
+.lhero{position:relative;overflow:hidden;isolation:isolate;padding:54px 0 64px;background:var(--hb)}
+.lhero::before{content:"";position:absolute;z-index:-1;width:min(700px,110vw);aspect-ratio:1;right:-16%;top:-30%;border-radius:50%;background:radial-gradient(circle,var(--hg),transparent 68%);animation:drift1 14s ease-in-out infinite alternate}
+.lhero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.crumb{font-size:.86rem;font-weight:600;color:var(--hm);margin-bottom:18px}
+.crumb a{color:inherit}
+.lhero h1{font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.02;color:var(--ht)}
+.lhero h1 .city{display:block;font-size:1.5em;letter-spacing:-.03em;background:var(--hc);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.08em;animation:rise 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.lhero .lede{color:var(--hm);max-width:46ch;margin-top:18px}
+.lhero .eyebrow{background:var(--he);color:var(--hec);margin-bottom:14px}
+.lhero .btn-ghost{background:transparent;border-color:var(--hgb);color:var(--ht)}
+.lhero .btn-ghost:hover{background:transparent;border-color:var(--ht);color:var(--ht)}
+.lphoto{position:relative;animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) both}
+.lphoto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:5px solid #fff;rotate:2deg;box-shadow:0 40px 70px -40px rgba(0,0,0,.6)}
+.nowcard{position:absolute;left:-18px;bottom:26px;max-width:270px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 16px;display:grid;gap:4px;box-shadow:0 26px 44px -22px rgba(0,0,0,.55);animation:floaty 6s ease-in-out infinite}
+.nowcard b{font-family:var(--display);font-size:1.1rem}
+.nowcard small{font-weight:800;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--nc)}
+.nowcard span{font-size:.9rem;color:var(--muted)}
+.lhero.fish{--hb:linear-gradient(160deg,#ffe9a8 0%,#fff6dc 45%,#fff 100%);--hg:rgba(245,184,31,.5);--ht:#22252a;--hm:#5c5547;--hc:linear-gradient(120deg,#c98a00,#f5b81f 55%,#e0802e);--he:#fff;--hec:#8f6200;--hgb:#d9c48a;--nc:#a3520f}
+.lhero.chs{--hb:linear-gradient(160deg,#0f2a47 0%,#17497c 55%,#2f8fd0 130%);--hg:rgba(120,200,255,.4);--ht:#fff;--hm:rgba(255,255,255,.82);--hc:linear-gradient(120deg,#bfe6ff,#7cc4f2 50%,#ffd35c);--he:rgba(255,255,255,.14);--hec:#bfe6ff;--hgb:rgba(255,255,255,.45);--nc:#1f6fc4}
+.glance{background:var(--gb);color:var(--gt)}
+.glance .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.glance div{padding:22px 18px;border-left:1px solid var(--gl)}
+.glance div:first-child{border-left:0;padding-left:0}
+.glance small{display:block;font-weight:800;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.glance b{font-family:var(--display);font-size:1.12rem}
+body.fish .glance{--gb:#22252a;--gt:#fff;--gl:rgba(255,255,255,.14)}
+body.fish .glance small{color:#ffd35c;opacity:1}
+body.chs .glance{--gb:#ffd35c;--gt:#221a05;--gl:rgba(34,26,5,.16)}
+body.chs .promo{background:#0f2a47;color:#fff;animation:none}
+body.chs .promo .tagp{background:#ffd35c;color:#221a05}
+body.chs .nav::after{background:linear-gradient(90deg,#7cc4f2,#1f6fc4)}
+body.fish .nav::after{background:linear-gradient(90deg,#ffd35c,#e0802e)}
+body.chs .eyebrow:not(.day){background:var(--skyl);color:var(--sky)}
+body.chs .dayband{background:linear-gradient(180deg,#e3f1fc,#f7fbff 55%,#fff)}
+body.fish .dayband{background:linear-gradient(180deg,#fff6dc,#fffdf6 55%,#fff)}
+body.fish .eyebrow.day{background:var(--warm);color:var(--deepamber)}
+body.chs .contact-band::before{background:linear-gradient(100deg,rgba(10,30,54,.96) 0%,rgba(23,73,124,.86) 55%,rgba(47,143,208,.55) 100%)}
+body.fish .contact-band::before{background:linear-gradient(100deg,rgba(24,22,16,.95) 0%,rgba(70,48,8,.8) 55%,rgba(224,128,46,.45) 100%)}
+@media (max-width:860px){.lhero{padding:34px 0 44px}.lhero .wrap{grid-template-columns:1fr}.lphoto img{aspect-ratio:4/3;rotate:1.2deg}.nowcard{left:10px;bottom:-18px}.glance .wrap{grid-template-columns:1fr 1fr}.glance div{padding:14px 12px}.glance div:nth-child(odd){border-left:0;padding-left:0}.glance div:nth-child(n+3){border-top:1px solid var(--gl)}}
 </style>
 </head>
 <body>
@@ -1062,10 +1104,12 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Lumen Exteriors home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="8.2" fill="#e8a51a"/><g stroke="#e8a51a" stroke-width="2.4" stroke-linecap="round"><path d="M20 3.5v6M20 30.5v6M3.5 20h6M30.5 20h6M8.3 8.3l4.3 4.3M27.4 27.4l4.3 4.3M8.3 31.7l4.3-4.3M27.4 12.6l4.3-4.3"/></g></svg><span class="wm"><b>LUMEN</b><small>EXTERIORS</small></span></a>
     <ul id="navList">
-      <li><a href="#area">Locations</a></li>
-      <li><a href="#windows">Window cleaning</a></li>
+      <li><a href="#seasons">When to clean</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#windows">How it's done</a></li>
+      <li><a href="#quote">Prices and quote</a></li>
       <li><a href="#work">Our work</a></li>
-            <li><a href="#about">About</a></li>
+      <li><a href="#about">About</a></li>
     </ul>
     <a class="btn btn-led" href="tel:+14632349179">(463) 234-9179</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navList"><span></span><span></span><span></span></button>
@@ -1077,10 +1121,10 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <div class="eyebrow">Pure-water window cleaning</div>
     <h1 aria-label="Glass that gleams. Views that sparkle."><span aria-hidden="true"><span class="gl1">Glass that <span class="gD" data-t="gleams.">gleams.</span></span><br><span class="rot"><span>Views that sparkle.</span><span>Homes that shine.</span><span>Streak-free, always.</span></span></span></h1>
-    <p class="lede">Lumen Exteriors, keeping homes bright around <a href="fishers/">Fishers, Indiana</a> and <a href="charleston/">Charleston, South Carolina</a>.</p>
+    <p class="lede">Lumen Exteriors, keeping homes bright in Fishers, Noblesville, Carmel, Westfield, Zionsville and nearby.</p>
     <div class="hero-ctas">
       <a class="btn btn-led" href="tel:+14632349179">Call or text (463) 234-9179</a>
-      <a class="btn btn-ghost" href="#area">Choose your location</a>
+      <a class="btn btn-ghost" href="#quote">Get a free quote</a>
     </div>
     <div class="h3trio">
       <img width="820" height="1093" src="work/arched-lakefront-sm.jpg" alt="Lakefront home with tall arched windows, freshly cleaned" style="object-position:50% 62%">
@@ -1092,16 +1136,40 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
 
 <div class="ticker"><div class="tk"><ul><li>Streak-free glass</li><li>Pure-water cleaning</li><li>No ladders on your siding</li><li>Frames and sills included</li><li>Inside and outside</li><li>Screens and tracks</li><li>Hard water stain removal</li><li>Homes and storefronts</li><li>Talk to the owner directly</li><li>Free quotes by text</li><li>Safe for plants and pets</li></ul><ul aria-hidden="true"><li>Streak-free glass</li><li>Pure-water cleaning</li><li>No ladders on your siding</li><li>Frames and sills included</li><li>Inside and outside</li><li>Screens and tracks</li><li>Hard water stain removal</li><li>Homes and storefronts</li><li>Talk to the owner directly</li><li>Free quotes by text</li><li>Safe for plants and pets</li></ul></div></div>
 
-<section id="area">
+<section id="seasons">
   <div class="wrap">
-    <div class="sec-head center">
-      <div class="eyebrow">Locations</div>
-      <h2>Two home bases: Fishers and Charleston</h2>
-      <p>Lumen has a branch in Fishers, Indiana and a branch in Charleston, South Carolina. Pick yours for prices, a free estimate, and the best times of year to clean in your area.</p>
+    <div class="sec-head">
+      <div class="eyebrow day">When to clean</div>
+      <h2>Clean windows all year in Fishers</h2>
+      <p>Indiana glass gets dirty in every season, so we clean in every season. Our plans are built around spring, summer and fall.</p>
     </div>
-    <div class="locs">
-      <a class="loc" href="fishers/"><div class="eyebrow">Indiana</div><h3>Fishers</h3><p>Fishers, Carmel, Westfield, Zionsville, Noblesville, Geist, McCordsville and North Indianapolis.</p><span class="go">Fishers window cleaning →</span></a>
-      <a class="loc sc" href="charleston/"><div class="eyebrow day">South Carolina</div><h3>Charleston</h3><p>Charleston and the Lowcountry communities around it.</p><span class="go">Charleston window cleaning →</span></a>
+    <div class="yr" id="yrline" role="img" aria-label="Cleaning times: Spring cleaning March – May, Summer cleaning July – August, Fall cleaning October – November, Winter cleaning December – February"><div class="yr-m" aria-hidden="true"><span class="on">Jan</span><span class="on">Feb</span><span class="on">Mar</span><span class="on">Apr</span><span class="on">May</span><span class="on">Jun</span><span class="on">Jul</span><span class="on">Aug</span><span class="on">Sep</span><span class="on">Oct</span><span class="on">Nov</span><span class="on">Dec</span></div><div class="yr-track"><div class="yr-b"><a href="#win-wi" style="grid-column:1/3;--t:#123a5c">Winter</a><a href="#win-sp" style="grid-column:3/6">Spring</a><a href="#win-su" style="grid-column:6/9;--t:#221a05">Summer</a><a href="#win-fa" style="grid-column:9/12">Fall</a></div><i class="yr-now" id="yrNow"></i></div></div>
+    <div class="wins" style="--n:4"><article class="win sp" id="win-sp" data-a="2" data-b="4"><div class="win-top"><span class="state"></span><small>Spring cleaning</small><b>March – May</b></div><div class="win-body"><p>Clears off winter road-salt film and grime, then the tree pollen and spring rain spots.</p><span class="chip">On both plans</span></div></article><article class="win su" id="win-su" data-a="6" data-b="7"><div class="win-top"><span class="state"></span><small>Summer cleaning</small><b>July – August</b></div><div class="win-body"><p>Takes off bugs, cobwebs, storm dust and sprinkler spots on the lower windows.</p><span class="chip">On the tri-annual plan</span></div></article><article class="win fa" id="win-fa" data-a="9" data-b="10"><div class="win-top"><span class="state"></span><small>Fall cleaning</small><b>October – November</b></div><div class="win-body"><p>Clears falling leaves, harvest dust and summer's leftover grime, before the hard freezes and holiday guests.</p><span class="chip">On both plans</span></div></article><article class="win wi" id="win-wi" data-a="11" data-b="1"><div class="win-top"><span class="state"></span><small>Winter cleaning</small><b>December – February</b></div><div class="win-body"><p>Clears road-salt spray and snow-melt spots. Inside glass any day, outside glass on days above freezing.</p><span class="chip">Weather permitting</span></div></article></div>
+    
+    <div class="plans-head" id="plans"><div class="eyebrow">Cleaning plans</div><h3 style="font-size:clamp(1.6rem,3vw,2.2rem)">Keep them clean all year</h3><p>One cleaning looks great for a while. A set schedule keeps your glass clear through every Indiana season, and you never have to remember to book.</p></div>
+    <div class="plans">
+      <article class="plan"><span class="tag">Twice a year</span><h3>Bi-annual plan</h3><p>Two cleanings, timed for the two seasons that hit Fishers glass hardest.</p>
+        <ul class="visits"><li><i style="--c:#5fae6b"></i>Spring cleaning<span>March to May</span></li><li><i style="--c:#e0802e"></i>Fall cleaning<span>October to November</span></li></ul>
+        <a class="btn btn-ghost" href="sms:+14632349179?&body=Hi%20Lumen%20Exteriors!%20I'm%20interested%20in%20the%20twice-a-year%20window%20cleaning%20plan.">Ask about twice a year</a></article>
+      <article class="plan top"><span class="tag">Three times a year</span><h3>Tri-annual plan</h3><p>Adds a summer visit, so your windows never go more than a few months between cleanings.</p>
+        <ul class="visits"><li><i style="--c:#5fae6b"></i>Spring cleaning<span>March to May</span></li><li><i style="--c:#f5b81f"></i>Summer cleaning<span>July to August</span></li><li><i style="--c:#e0802e"></i>Fall cleaning<span>October to November</span></li></ul>
+        <a class="btn btn-led" href="sms:+14632349179?&body=Hi%20Lumen%20Exteriors!%20I'm%20interested%20in%20the%20three-times-a-year%20window%20cleaning%20plan.">Ask about three times a year</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="local" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Local conditions</div>
+      <h2>What Indiana puts on your windows</h2>
+      <p>Every area has its own mix of grime. Around Fishers, these four do most of the damage.</p>
+    </div>
+    <div class="elems">
+      <article class="elem" style="--c:#2f8fd0;--cb:#eaf5fe;--ct:#1f6fc4"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c3.4 4 6.5 7.6 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 10.100 8.600 6.500 12 2.500z"/></svg></div><small>All summer</small><h3>Hard water spots</h3><p>Sprinklers and hoses leave white mineral spots on the lower windows. Light spotting comes off in a normal cleaning. Heavy stains need extra treatment.</p></article>
+      <article class="elem" style="--c:#7fb9e6;--cb:#f0f7fd;--ct:#1f6fc4;--t:#123a5c;--dl:-1.5s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.300 7l17.400 10M20.700 7 3.300 17M12 6l-2.500-2.500M12 6l2.500-2.500M12 18l-2.500 2.500M12 18l2.500 2.500"/></svg></div><small>Winter</small><h3>Road salt film</h3><p>Winter road spray dries into a gray film, mostly on glass that faces the street or the driveway.</p></article>
+      <article class="elem" style="--c:#4fa35c;--cb:#eaf6ec;--ct:#2f7a3c;--dl:-3s"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.500 3.500C11 3.500 4.500 8.500 4.500 15.500c0 1 .2 2 .5 2.800L3 20.300l1.400 1.400 2-2c.9.500 2 .800 3.100.800 7 0 11-7.500 11-17zM8 16c2-4 5-6.500 9-8.500-3 2.500-5.500 5.500-7 9.500z"/></svg></div><small>Spring</small><h3>Tree pollen</h3><p>Spring pollen sticks to glass and screens, and the next rain turns it into streaks.</p></article>
+      <article class="elem" style="--c:#e0802e;--cb:#fdefe2;--ct:#a3520f;--dl:-4.5s"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="8" r="2.200"/><circle cx="13" cy="5" r="1.600"/><circle cx="18" cy="10" r="2.600"/><circle cx="10" cy="13" r="1.800"/><circle cx="5" cy="17" r="1.500"/><circle cx="15" cy="18" r="2.200"/></svg></div><small>Fall</small><h3>Harvest and building dust</h3><p>Harvest season and new construction both put fine dust in the air. It settles on sills, frames and tracks.</p></article>
     </div>
   </div>
 </section>
@@ -1110,10 +1178,10 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow day">How it's done</div>
-      <h2>Spotless glass with pure water</h2>
-      <p>Tap water and spray cleaners leave something behind when they dry. Hard tap water is full of dissolved minerals, and glass cleaner leaves a thin film of soap. Pure water has nothing left in it, so it dries clear.</p>
+      <h2>From Indiana tap water to spot-free glass</h2>
+      <p>Central Indiana's hard water is full of dissolved minerals, which is why hose water dries into white spots. Our filtration cart takes them out before the water ever touches your windows.</p>
     </div>
-    <div class="split">
+<div class="split">
       <div class="ph"><img width="619" height="1100" src="work/pure-water-pole-sm.jpg" alt="Lumen Exteriors pure-water filtration cart with a water-fed pole cleaning a window" loading="lazy"></div>
       <div class="tx"><div>
         <div class="eyebrow day">How we clean high glass</div>
@@ -1127,11 +1195,25 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
         </div>
       </div></div>
     </div>
-
+    <div class="stages" style="margin-top:22px">
+      <article class="stage" style="--c:#e0802e;--cb:#fdefe2;--ct:#a3520f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3.500 4.500h17l-6.500 8v6l-4 2v-8z"/></svg></div><small>Stage 1</small><h3>Sediment filter</h3><p>Catches the large particles, sediment and debris in raw tap water.</p><span class="tds">~300 TDS tap water</span></article>
+      <i class="sarrow" aria-hidden="true"></i>
+      <article class="stage" style="--c:#2f8fd0;--cb:#eaf5fe;--ct:#1f6fc4;--dl:-2s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></div><small>Stage 2</small><h3>Carbon block filter</h3><p>Strips out chlorine, chemicals and dissolved organic compounds.</p><span class="tds">Chlorine removed</span></article>
+      <i class="sarrow" aria-hidden="true"></i>
+      <article class="stage done" style="--c:#2e9e5b;--cb:#e8f6ee;--ct:#1f7a43;--dl:-4s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2.500 5 13.500h6l-1 8 8-11h-6z"/></svg></div><small>Stage 3</small><h3>DI resin filter</h3><p>Deionization pulls out the last of the dissolved minerals, leaving pure water.</p><span class="tds">0 TDS ✓</span></article>
+    </div>
+    <div class="proof">
+      <video width="960" height="540" src="work/tds-test.mp4" poster="work/tds-test-poster.jpg" muted loop playsinline preload="none" data-auto aria-label="Testing the water from the pole with a TDS meter, which reads 0000 parts per million"></video>
+      <div class="tx"><div class="eyebrow">Tested on the job</div><div class="big">0000<span>PPM</span></div><h3>The meter reads zero</h3><p>TDS stands for total dissolved solids: the minerals that dry into spots. We test the water coming out of the pole with a meter, and it reads zero parts per million. Nothing in the water means nothing left on your glass.</p></div>
+    </div>
+    <div class="extras">
+      <article class="x1"><span class="grade">#0000</span><div><small>For the stubborn stuff</small><h3>Quad-zero steel wool</h3><p>Some buildup won't rinse off, like hard water spots and baked-on grime. We work it loose with #0000 steel wool, the finest grade made. It's the best abrasive for glass: tough on what's stuck to it, and fine enough not to scratch standard window glass.</p></div></article>
+      <article class="x2"><span class="grade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v4H4zM12 9v6M9.500 21l1-6h3l1 6"/></svg></span><div><small>Inside the house</small><h3>Interior glass by hand</h3><p>Pure water does the work outside. Inside, we clean by hand with a squeegee and a mild cleaner.</p></div></article>
+    </div>
   </div>
 </section>
 
-<section id="watch" style="padding-top:20px">
+<section id="watch">
   <div class="wrap">
     <div class="cine">
       <video width="1280" height="720" src="work/pole-reel.mp4" poster="work/pole-reel-poster.jpg" muted loop playsinline preload="none" data-auto aria-label="Jack cleaning a two-story window wall from the ground with the pure-water pole"></video>
@@ -1154,11 +1236,56 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
   </div>
 </section>
 
+<section id="quote" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Pricing and free quote</div>
+      <h2>Simple pricing. Your estimate in a minute.</h2>
+      <p>Here's what we charge per pane. Use the estimator below to see a price range for your home, then text it to us and we'll confirm the exact price.</p>
+    </div>
+    <div class="prices">
+      <article><span class="pk">Window cleaning</span><h3>Outside only</h3><div class="pp">$6–$8 <small>per pane</small></div></article>
+      <article><span class="pk">Window cleaning</span><h3>Inside and outside</h3><div class="pp">$12–$14 <small>per pane</small></div></article>
+    </div>
+    <p class="pnote">Screens, very dirty tracks and hard water removal are extra and priced when we see the windows.</p>
+    <div class="q">
+      <div class="qform">
+        <fieldset id="qWin">
+          <legend>Window cleaning</legend>
+          <div class="qrow"><span class="ql">What should we clean?</span>
+            <div class="qseg" role="group" aria-label="Inside or outside">
+              <button type="button" data-side="ext" aria-pressed="true"><b>Outside only</b><span>$6 to $8 per pane</span></button>
+              <button type="button" data-side="both" aria-pressed="false"><b>Inside and outside</b><span>$12 to $14 per pane</span></button>
+            </div></div>
+          <div class="qrow"><label class="ql" for="qPanes">How many panes of glass?</label>
+            <div class="qnum"><button type="button" data-step="qPanes" data-d="-1" aria-label="Fewer panes">−</button><input id="qPanes" type="number" inputmode="numeric" min="0" max="500" value="30"><button type="button" data-step="qPanes" data-d="1" aria-label="More panes">+</button></div>
+            <p class="qhelp">A pane is one piece of glass. A window that slides up and down usually has two. A rough count is fine.</p></div>
+          <div class="qrow"><span class="ql">Any extras? <em>Priced when we see the windows</em></span>
+            <div class="qchecks">
+              <label><input type="checkbox" id="qScreens"> Screen cleaning</label>
+              <label><input type="checkbox" id="qTracks"> Deep clean of very dirty tracks</label>
+              <label><input type="checkbox" id="qHard"> Hard water stain removal</label>
+            </div></div>
+        </fieldset>
+      </div>
+      <aside class="qout" aria-live="polite">
+        <div class="eyebrow">Your estimate</div>
+        <div class="qtotal" id="qTotal">$180 to $240</div>
+        <ul class="qlines" id="qLines"></ul>
+        <p class="qnote" id="qNote"></p>
+        <a class="btn btn-led" id="qSms" href="sms:+14632349179">Text us this estimate</a>
+        <a class="btn btn-ghost" id="qMail" href="mailto:lumenexteriorsllc@gmail.com">Email it instead</a>
+        <p class="qfine">This is an estimate, not a final price. We confirm the exact price after we see your home. Call or text (463) 234-9179.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <section id="work" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Our work</div>
-      <h2>A few recent jobs</h2>
+      <h2>Recent jobs</h2>
       <p>Real photos and videos from our own jobs. Tap any one to see it up close.</p>
     </div>
     <div class="work">
@@ -1166,10 +1293,20 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
       <button class="tile" data-w="1" aria-label="Open: Lakefront glass railing"><video width="720" height="1280" src="work/glass-railing.mp4" poster="work/glass-railing-poster.jpg" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="play">Video</span><span class="wcap">Lakefront glass railing</span></button>
       <button class="tile" data-w="2" aria-label="Open: Arched lakefront windows"><img width="820" height="1093" src="work/arched-lakefront-sm.jpg" alt="Arched lakefront windows" loading="lazy"><span class="wcap">Arched lakefront windows</span></button>
       <button class="tile" data-w="3" aria-label="Open: Commercial glass wall"><img width="619" height="1100" src="work/commercial-pole-sm.jpg" alt="Commercial glass wall" loading="lazy"><span class="wcap">Commercial glass wall</span></button>
-      <button class="tile" data-w="10" aria-label="Open: Storefront and commercial glass"><video width="720" height="1280" src="work/storefront.mp4" poster="work/storefront-poster.jpg" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="play">Video</span><span class="wcap">Storefront and commercial glass</span></button>
+      <button class="tile" data-w="4" aria-label="Open: Front picture window"><img width="820" height="1093" src="work/shutter-window-sm.jpg" alt="Front picture window" loading="lazy"><span class="wcap">Front picture window</span></button>
+      <button class="tile" data-w="5" aria-label="Open: Lakefront deck windows"><video width="720" height="1280" src="work/lake-deck.mp4" poster="work/lake-deck-poster.jpg" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="play">Video</span><span class="wcap">Lakefront deck windows</span></button>
+      <button class="tile" data-w="6" aria-label="Open: Lakeside windows"><img width="820" height="1093" src="work/lake-windows-sm.jpg" alt="Lakeside windows" loading="lazy"><span class="wcap">Lakeside windows</span></button>
       <button class="tile" data-w="7" aria-label="Open: Covered patio windows and door"><img width="820" height="615" src="work/patio-wide-sm.jpg" alt="Covered patio windows and door" loading="lazy"><span class="wcap">Covered patio windows and door</span></button>
-      <button class="tile" data-w="16" aria-label="Open: Bay windows, two stories"><img width="820" height="1093" src="work/bay-windows-sm.jpg" alt="Bay windows, two stories" loading="lazy"><span class="wcap">Bay windows, two stories</span></button>
+      <button class="tile" data-w="8" aria-label="Open: Three stories with a bay window"><img width="820" height="1093" src="work/bay-three-story-sm.jpg" alt="Three stories with a bay window" loading="lazy"><span class="wcap">Three stories with a bay window</span></button>
+      <button class="tile" data-w="9" aria-label="Open: Lower-level lake windows"><img width="820" height="1093" src="work/lake-reflection-sm.jpg" alt="Lower-level lake windows" loading="lazy"><span class="wcap">Lower-level lake windows</span></button>
+      <button class="tile" data-w="10" aria-label="Open: Storefront and commercial glass"><video width="720" height="1280" src="work/storefront.mp4" poster="work/storefront-poster.jpg" muted loop playsinline preload="none" data-auto aria-hidden="true"></video><span class="play">Video</span><span class="wcap">Storefront and commercial glass</span></button>
+      <button class="tile" data-w="11" aria-label="Open: Two-story brick home"><img width="820" height="1093" src="work/brick-two-story-sm.jpg" alt="Two-story brick home" loading="lazy"><span class="wcap">Two-story brick home</span></button>
       <button class="tile" data-w="12" aria-label="Open: Three-story lakefront home"><img width="619" height="1100" src="work/lakefront-sm.jpg" alt="Three-story lakefront home" loading="lazy"><span class="wcap">Three-story lakefront home</span></button>
+      <button class="tile" data-w="13" aria-label="Open: Front porch home"><img width="820" height="1093" src="work/front-porch-sm.jpg" alt="Front porch home" loading="lazy"><span class="wcap">Front porch home</span></button>
+      <button class="tile" data-w="14" aria-label="Open: French doors and sidelights"><img width="820" height="1093" src="work/french-doors-sm.jpg" alt="French doors and sidelights" loading="lazy"><span class="wcap">French doors and sidelights</span></button>
+      <button class="tile" data-w="15" aria-label="Open: Side windows, both levels"><img width="820" height="1093" src="work/brick-side-sm.jpg" alt="Side windows, both levels" loading="lazy"><span class="wcap">Side windows, both levels</span></button>
+      <button class="tile" data-w="16" aria-label="Open: Bay windows, two stories"><img width="820" height="1093" src="work/bay-windows-sm.jpg" alt="Bay windows, two stories" loading="lazy"><span class="wcap">Bay windows, two stories</span></button>
+      <button class="tile" data-w="17" aria-label="Open: Pure-water pole system"><img width="619" height="1100" src="work/pure-water-pole-sm.jpg" alt="Pure-water pole system" loading="lazy"><span class="wcap">Pure-water pole system</span></button>
     </div>
   </div>
 </section>
@@ -1187,6 +1324,58 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
         <div class="asign"><b>Jack Tholen</b><span>Owner, Lumen Exteriors</span></div>
         <div><a class="btn btn-led" href="tel:+14632349179">Call or text Jack: (463) 234-9179</a></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq">
+      <details><summary>How often should I have my windows cleaned?</summary><p>We recommend two or three cleanings a year. Our bi-annual plan covers spring (March to May) and fall (October to November). Our tri-annual plan adds a summer cleaning in July or August.</p></details>
+      <details><summary>Do you clean windows in winter?</summary><p>Yes, with limits. Inside glass can be cleaned any day. Outside pure-water cleaning needs temperatures above freezing, so we book those for milder days.</p></details>
+      <details><summary>Can you remove hard water stains from sprinklers?</summary><p>Light spotting usually comes off in a normal cleaning. Heavy, long-standing mineral stains can need extra treatment, so mention them when you reach out and we will take a look.</p></details>
+      <details><summary>Do I need to be home?</summary><p>For exterior-only cleanings, usually not, as long as we can reach the windows. For interior work, someone needs to be home to let us in.</p></details>
+      <details><summary>How do I get a price?</summary><p>Call or text (463) 234-9179 with your address and what you'd like cleaned. We'll get back to you with a clear price.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="area" style="padding-top:0">
+  <div class="wrap area">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="eyebrow">Service area</div>
+        <h2>Local to Hamilton County and the north side</h2>
+        <p>We're based in Fishers and work across the surrounding towns. Not sure if you're in range? Just call or text.</p>
+      </div>
+            <ul class="townlist">
+        <li class="home">Fishers (home base)</li><li>Carmel</li><li>Westfield</li><li>Zionsville</li><li>Noblesville</li><li>Geist</li><li>McCordsville</li><li>North Indianapolis</li>
+      </ul>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 420 320" role="img" aria-label="Map showing Fishers at the center with Carmel, Westfield, Zionsville, Noblesville and nearby towns around it">
+        <defs><radialGradient id="reach" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2ae1c" stop-opacity=".22"/><stop offset="1" stop-color="#f2ae1c" stop-opacity="0"/></radialGradient></defs>
+        <rect width="420" height="320" rx="12" fill="#faf8f3"/>
+        <g stroke="#ece8dd" stroke-width="1"><path d="M0 80H420M0 160H420M0 240H420M105 0V320M210 0V320M315 0V320"/></g>
+        <path d="M150 320 C170 250 200 210 230 170 S290 90 300 0" stroke="#dfe7ea" stroke-width="6" fill="none"/>
+        <path d="M0 210 C120 200 220 190 420 120" stroke="#ffffff" stroke-width="5" fill="none"/>
+        <circle cx="250" cy="170" r="150" fill="url(#reach)"/>
+        <circle cx="250" cy="170" r="110" fill="none" stroke="#f2ae1c" stroke-opacity=".5" stroke-dasharray="3 7"/>
+        <g font-family="Figtree, sans-serif" font-size="13" font-weight="600" fill="#22252a">
+          <circle cx="250" cy="170" r="7" fill="none" stroke="#f2ae1c" stroke-width="2"><animate attributeName="r" values="7;34" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="250" cy="170" r="7" fill="#f2ae1c"/><text x="262" y="175" fill="#8f6200" font-size="15" font-weight="800">Fishers</text>
+          <circle cx="175" cy="160" r="4.5" fill="#8a9099"/><text x="122" y="152">Carmel</text>
+          <circle cx="170" cy="85" r="4.5" fill="#8a9099"/><text x="112" y="78">Westfield</text>
+          <circle cx="70" cy="175" r="4.5" fill="#8a9099"/><text x="34" y="200">Zionsville</text>
+          <circle cx="272" cy="78" r="4.5" fill="#8a9099"/><text x="282" y="72">Noblesville</text>
+          <circle cx="305" cy="225" r="4.5" fill="#8a9099"/><text x="315" y="230">Geist</text>
+          <circle cx="345" cy="265" r="4.5" fill="#8a9099"/><text x="290" y="290">McCordsville</text>
+          <circle cx="175" cy="270" r="4.5" fill="#8a9099"/><text x="80" y="292">North Indianapolis</text>
+        </g>
+      </svg>
     </div>
   </div>
 </section>
@@ -1215,7 +1404,7 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
 <footer>
   <img class="flogo" src="work/lumen-logo.png" alt="Lumen Exteriors logo" loading="lazy" width="132" height="132">
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Lumen Exteriors LLC · <span class="floc"><a href="fishers/">Fishers, Indiana</a> · <a href="charleston/">Charleston, South Carolina</a></span></span>
+    <span>© <span id="yr">2026</span> Lumen Exteriors LLC · Fishers, Indiana</span>
     <span>Pure-water window cleaning</span>
   </div>
 </footer>
@@ -1421,6 +1610,19 @@ footer{border-top:4px solid transparent;border-image:linear-gradient(90deg,var(-
   function stop(){ clearInterval(timer); timer=null; }
   var flow=document.querySelector('.flow');
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es[0].isIntersecting?start():stop(); },{threshold:.15}).observe(flow); else start();
+})();
+</script>
+<script>
+(function(){
+  var d=new Date(), m=d.getMonth(), dim=new Date(d.getFullYear(),m+1,0).getDate();
+  var now=document.getElementById('yrNow'); if(now) now.style.setProperty('--x',((m+(d.getDate()-.5)/dim)/12*100).toFixed(2)+'%');
+  var wins=[].slice.call(document.querySelectorAll('.win')), cur=null, next=null, best=99;
+  wins.forEach(function(w){ var a=+w.dataset.a,b=+w.dataset.b; if(a<=b?(m>=a&&m<=b):(m>=a||m<=b)) cur=w; var gap=(a-m+12)%12; if(gap>0&&gap<best){ best=gap; next=w; } });
+  var pick=cur||next; if(pick){ pick.classList.add(cur?'now':'next'); pick.querySelector('.state').textContent=cur?'Booking now':'Up next'; }
+  var s=document.getElementById('nowS'); if(s&&pick){ s.textContent=(cur?'Right now: ':'Up next: ')+pick.querySelector('small').textContent; document.getElementById('nowT').textContent=pick.querySelector('b').textContent; document.getElementById('nowB').textContent=pick.querySelector('p').textContent; }
+  var yr=document.getElementById('yrline'); if(!yr) return;
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ yr.classList.add('in'); o.disconnect(); } },{threshold:.4}).observe(yr); else yr.classList.add('in');
+  setTimeout(function(){ yr.classList.add('in'); },6000);
 })();
 </script>
 </body>
