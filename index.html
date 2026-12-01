@@ -1107,6 +1107,65 @@ body.fish .contact-band::before{background:linear-gradient(100deg,rgba(24,22,16,
 .whyplan div{padding:18px 20px;border-radius:18px;background:#fff;border:1px solid #f3e2b0}
 .whyplan b{display:block;font-family:var(--display);font-size:1.1rem;margin-bottom:4px}
 .whyplan span{color:var(--muted);font-size:.96rem}
+
+/* ===== layout polish: centered headers, tighter spacing, phone fit ===== */
+.sec-head{text-align:center;margin-left:auto;margin-right:auto;justify-items:center}
+.sec-head .eyebrow{justify-self:center}
+.sec-head h2{text-wrap:balance}
+.sec-head p{text-wrap:pretty}
+.area .sec-head{text-align:left;justify-items:start;margin-left:0}
+.area .sec-head .eyebrow{justify-self:start}
+h1,h2,h3{text-wrap:balance}
+/* season cards: same height header whether or not the tag shows */
+.win-top{padding-top:46px;min-height:150px;align-content:end}
+.win .state{position:absolute;left:20px;top:14px;margin:0}
+.wins .win{grid-template-rows:auto 1fr}
+.win-body{grid-template-rows:1fr auto}
+.elem,.stage,.steps3 article,.whyplan div{height:100%}
+.split{min-height:0}
+.split .ph{min-height:420px}
+.ccard .v{word-break:normal;overflow-wrap:anywhere}
+@media (max-width:1000px){section{padding:76px 0}.contact-band{padding:84px 0}}
+@media (max-width:900px){
+  section{padding:56px 0}
+  .dayband,.plansec{padding:56px 0}
+  .sec-head{margin-bottom:28px;gap:10px}
+  .sec-head p{font-size:1.02rem}
+  .lede{font-size:1.02rem}
+  /* text beside pictures stacks and centers */
+  .split .tx{padding:26px 20px 28px;justify-content:center;text-align:center}
+  .split .tx > div{justify-items:center}
+  .split .ph{min-height:0;aspect-ratio:4/3}
+  .facts{justify-content:center}
+  .cine-cap{text-align:center;justify-items:center;max-width:none}
+  .proof .tx{text-align:center;justify-items:center}
+  .about{padding:16px}
+  .atext{text-align:center;justify-items:center}
+  .atext p{text-align:left}
+  .asign{justify-items:center}
+  .area{gap:28px}
+  .area .sec-head{text-align:center;justify-items:center;margin-left:auto}
+  .area .sec-head .eyebrow{justify-self:center}
+  .townlist{justify-content:center;margin-top:18px}
+  .contact{gap:26px}
+  .contact > div:first-child{text-align:center;display:grid;justify-items:center}
+  .contact p{margin-left:auto;margin-right:auto}
+  .ccard{padding:14px 14px;gap:10px}
+  .ccard .v{font-size:.95rem}
+  footer .wrap{justify-content:center;text-align:center;flex-direction:column;align-items:center;gap:6px}
+  .steps3 article,.whyplan div,.elem{text-align:center;justify-items:center}
+  .steps3 article::before{margin-left:auto;margin-right:auto}
+  .prices article{text-align:center}
+  .extras article{text-align:center;justify-items:center}
+  .extras .grade{justify-self:center}
+  .plan{padding:24px 20px}
+  .win-top{min-height:0;padding-top:44px}
+  .win-top b{font-size:1.9rem}
+  .wins{margin-top:28px}
+  .yr-m span{font-size:.58rem}
+  .h3trio{margin-top:26px}
+}
+@media (max-width:380px){.ccard .v{font-size:.86rem}.hero3 h1{font-size:2.05rem}}
 </style>
 </head>
 <body>
