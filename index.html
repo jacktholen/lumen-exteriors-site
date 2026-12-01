@@ -1201,6 +1201,32 @@ h1,h2,h3{text-wrap:balance}
 .rain .fine{font-size:.9rem;color:rgba(255,255,255,.62);margin-top:10px}
 .rain .btn{white-space:nowrap}
 @media (max-width:980px){.rain{grid-template-columns:1fr;text-align:center;justify-items:center}.rain p{margin-left:auto;margin-right:auto}.rain .seal{width:128px;height:128px}.rain .seal b{font-size:2.7rem}}
+
+/* hard water stain removal */
+.hw{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+@media (max-width:900px){.hw{grid-template-columns:1fr}}
+.hwglass{position:relative;aspect-ratio:4/3;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#cfe8fb 0%,#9fd0f2 45%,#6fb3e4 100%);box-shadow:0 0 0 10px #fff,0 0 0 11px var(--line),0 40px 70px -40px rgba(31,111,196,.7)}
+.hwglass::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 38%,transparent 46%,transparent 60%,rgba(255,255,255,.3) 64%,transparent 68%)}
+.hwglass .mull{position:absolute;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.hwglass .mull.v{top:0;bottom:0;left:50%;width:10px;margin-left:-5px}
+.hwglass .mull.h{left:0;right:0;top:50%;height:10px;margin-top:-5px}
+.hwglass .stain{position:absolute;inset:0;animation:hwclear 7s ease-in-out infinite}
+.hwglass .stain i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0 30%,rgba(255,255,255,.55) 55%,rgba(255,255,255,0) 72%)}
+.hwglass .stain b{position:absolute;left:var(--x);top:0;width:var(--w,14px);height:var(--h,60%);border-radius:0 0 20px 20px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.35) 70%,rgba(255,255,255,0))}
+@keyframes hwclear{0%,30%{clip-path:inset(0 0 0 0)}65%,88%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 0)}}
+.hwglass .wiper{position:absolute;top:-4%;bottom:-4%;width:16px;border-radius:10px;background:linear-gradient(90deg,#2b2f36,#4a505a);box-shadow:0 0 18px rgba(255,255,255,.7);animation:hwwipe 7s ease-in-out infinite}
+@keyframes hwwipe{0%,30%{left:-6%;opacity:0}33%{opacity:1}65%{left:100%;opacity:1}68%,100%{left:104%;opacity:0}}
+.hwglass .lab{position:absolute;left:14px;bottom:14px;padding:6px 12px;border-radius:999px;background:rgba(15,42,71,.85);color:#fff;font-weight:800;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.hwtext{display:grid;gap:16px}
+.hwtext .eyebrow{justify-self:start}
+.hwtext p{color:var(--muted);font-size:1.06rem}
+.causes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.causes{grid-template-columns:1fr}}
+.causes div{padding:16px 18px;border-radius:18px;background:var(--skyl);border:1px solid #d5e8f8}
+.causes b{display:block;font-family:var(--display);font-size:1.1rem;color:#123a5c;margin-bottom:4px}
+.causes span{color:#3d5874;font-size:.95rem}
+.hwnote{padding:14px 18px;border-radius:16px;background:var(--warm);border:1px solid #f3e2b0;color:#5c4a1c;font-size:.96rem}
+@media (max-width:900px){.hwtext{text-align:center;justify-items:center}.hwtext .eyebrow{justify-self:center}.causes div{text-align:left}}
 </style>
 </head>
 <body>
@@ -1307,10 +1333,30 @@ h1,h2,h3{text-wrap:balance}
       <p>Every area has its own mix of grime. Around Fishers, these four do most of the damage.</p>
     </div>
     <div class="elems">
-      <article class="elem" style="--c:#2f8fd0;--cb:#eaf5fe;--ct:#1f6fc4"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c3.4 4 6.5 7.6 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 10.100 8.600 6.500 12 2.500z"/></svg></div><small>All summer</small><h3>Hard water spots</h3><p>Sprinklers and hoses leave white mineral spots on the lower windows. Light spotting comes off in a normal cleaning. Heavy stains need extra treatment.</p></article>
+      <article class="elem" style="--c:#2f8fd0;--cb:#eaf5fe;--ct:#1f6fc4"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c3.4 4 6.5 7.6 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 10.100 8.600 6.500 12 2.500z"/></svg></div><small>All summer</small><h3>Hard water spots</h3><p>Sprinkler lines and runoff from the siding leave white calcium spots and streaks. Light spotting comes off in a normal cleaning. Deep buildup needs <a href="#hard-water" style="color:inherit;font-weight:700">hard water stain removal</a>.</p></article>
       <article class="elem" style="--c:#7fb9e6;--cb:#f0f7fd;--ct:#1f6fc4;--t:#123a5c;--dl:-1.5s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.300 7l17.400 10M20.700 7 3.300 17M12 6l-2.500-2.500M12 6l2.500-2.500M12 18l-2.500 2.500M12 18l2.500 2.500"/></svg></div><small>Winter</small><h3>Road salt film</h3><p>Winter road spray dries into a gray film, mostly on glass that faces the street or the driveway.</p></article>
       <article class="elem" style="--c:#4fa35c;--cb:#eaf6ec;--ct:#2f7a3c;--dl:-3s"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.500 3.500C11 3.500 4.500 8.500 4.500 15.500c0 1 .2 2 .5 2.800L3 20.300l1.400 1.400 2-2c.9.500 2 .800 3.100.800 7 0 11-7.500 11-17zM8 16c2-4 5-6.500 9-8.500-3 2.500-5.500 5.500-7 9.500z"/></svg></div><small>Spring</small><h3>Tree pollen</h3><p>Spring pollen sticks to glass and screens, and the next rain turns it into streaks.</p></article>
       <article class="elem" style="--c:#e0802e;--cb:#fdefe2;--ct:#a3520f;--dl:-4.5s"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="8" r="2.200"/><circle cx="13" cy="5" r="1.600"/><circle cx="18" cy="10" r="2.600"/><circle cx="10" cy="13" r="1.800"/><circle cx="5" cy="17" r="1.500"/><circle cx="15" cy="18" r="2.200"/></svg></div><small>Fall</small><h3>Harvest and building dust</h3><p>Harvest season and new construction both put fine dust in the air. It settles on sills, frames and tracks.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="hard-water" style="padding-top:0">
+  <div class="wrap hw">
+    <div class="hwglass" role="img" aria-label="Illustration of white hard water spots and streaks being wiped off a window">
+      <div class="stain"><i style="--x:61%;--y:75%;--s:34px"></i><i style="--x:63%;--y:68%;--s:26px"></i><i style="--x:79%;--y:52%;--s:15px"></i><i style="--x:69%;--y:70%;--s:30px"></i><i style="--x:82%;--y:90%;--s:15px"></i><i style="--x:16%;--y:68%;--s:19px"></i><i style="--x:22%;--y:45%;--s:27px"></i><i style="--x:85%;--y:42%;--s:29px"></i><i style="--x:54%;--y:68%;--s:30px"></i><i style="--x:82%;--y:81%;--s:15px"></i><i style="--x:83%;--y:40%;--s:26px"></i><i style="--x:12%;--y:43%;--s:11px"></i><i style="--x:28%;--y:55%;--s:29px"></i><i style="--x:7%;--y:89%;--s:24px"></i><i style="--x:45%;--y:68%;--s:28px"></i><i style="--x:29%;--y:73%;--s:17px"></i><i style="--x:85%;--y:58%;--s:25px"></i><i style="--x:4%;--y:82%;--s:12px"></i><i style="--x:62%;--y:81%;--s:18px"></i><i style="--x:56%;--y:75%;--s:12px"></i><i style="--x:36%;--y:60%;--s:34px"></i><i style="--x:33%;--y:72%;--s:19px"></i><i style="--x:7%;--y:44%;--s:28px"></i><i style="--x:17%;--y:65%;--s:13px"></i><i style="--x:41%;--y:64%;--s:12px"></i><i style="--x:6%;--y:83%;--s:10px"></i><i style="--x:31%;--y:53%;--s:11px"></i><i style="--x:64%;--y:64%;--s:32px"></i><i style="--x:54%;--y:66%;--s:12px"></i><i style="--x:76%;--y:80%;--s:16px"></i><i style="--x:90%;--y:57%;--s:20px"></i><i style="--x:15%;--y:59%;--s:20px"></i><i style="--x:5%;--y:66%;--s:34px"></i><i style="--x:19%;--y:48%;--s:17px"></i><i style="--x:16%;--y:40%;--s:11px"></i><i style="--x:63%;--y:91%;--s:25px"></i><i style="--x:26%;--y:83%;--s:27px"></i><i style="--x:28%;--y:68%;--s:26px"></i><i style="--x:28%;--y:86%;--s:34px"></i><i style="--x:20%;--y:66%;--s:30px"></i><i style="--x:53%;--y:47%;--s:22px"></i><i style="--x:57%;--y:53%;--s:10px"></i><i style="--x:38%;--y:91%;--s:28px"></i><i style="--x:42%;--y:41%;--s:16px"></i><i style="--x:27%;--y:65%;--s:29px"></i><i style="--x:86%;--y:76%;--s:13px"></i><b style="--x:9%;--w:12px;--h:46%"></b><b style="--x:22%;--w:8px;--h:30%"></b><b style="--x:38%;--w:14px;--h:55%"></b><b style="--x:61%;--w:10px;--h:38%"></b><b style="--x:73%;--w:16px;--h:62%"></b><b style="--x:88%;--w:9px;--h:34%"></b></div><i class="mull v"></i><i class="mull h"></i><span class="wiper"></span><span class="lab">Hard water stains</span>
+    </div>
+    <div class="hwtext">
+      <div class="eyebrow day">Hard water stain removal</div>
+      <h2>Getting the calcium out of your glass</h2>
+      <p>Those cloudy white spots that won't wipe off are calcium and other minerals from hard water. Each time the water dries, it leaves a little more behind, and over time the buildup bonds to the glass so a normal cleaning can't touch it.</p>
+      <div class="causes">
+        <div><b>Sprinkler lines</b><span>Lawn sprinklers spray the lower windows day after day, leaving layer on layer of mineral spots.</span></div>
+        <div><b>Runoff from the siding</b><span>Rain and overflowing gutters run down the siding and drip onto the glass, leaving white streaks below.</span></div>
+      </div>
+      <p>We work the deep calcium out of the glass with #0000 steel wool, the finest grade made, then finish with a pure-water rinse so nothing new is left behind.</p>
+      <p class="hwnote">Hard water stain removal is priced when we see the windows, since it depends on how long the buildup has been there. Mention it when you reach out.</p>
+      <div><a class="btn btn-led" href="sms:+14632349179?&body=Hi%20Lumen%20Exteriors!%20I%20have%20hard%20water%20stains%20on%20my%20windows.">Text us about hard water stains</a></div>
     </div>
   </div>
 </section>
@@ -1480,7 +1526,7 @@ h1,h2,h3{text-wrap:balance}
       <details><summary>How do service plans work?</summary><p>Pick two, three or four cleanings a year and we put them on the calendar for the season windows shown above. On the tri-annual plan you choose whether your third cleaning is in summer or December. Every plan comes with a free extra once a year, which is all screens and tracks need on a regular schedule: screen cleaning and track detailing on quarterly, screen cleaning on tri-annual, and track detailing on bi-annual. You can still call or text any time to move a date or add a cleaning.</p></details>
       <details><summary>What if it rains after you clean?</summary><p>Every job is backed by our 7-day rain guarantee. Our final rinse is pure deionized water, so rain on fresh glass usually dries clear. If rain does leave marks within 7 days of your cleaning, call or text us and we'll touch them up for free.</p></details>
       <details><summary>Do you clean windows in winter?</summary><p>Yes, with limits. Inside glass can be cleaned any day. Outside pure-water cleaning needs temperatures above freezing, so we book those for milder days.</p></details>
-      <details><summary>Can you remove hard water stains from sprinklers?</summary><p>Light spotting usually comes off in a normal cleaning. Heavy, long-standing mineral stains can need extra treatment, so mention them when you reach out and we will take a look.</p></details>
+      <details><summary>Can you remove hard water stains from sprinklers and siding runoff?</summary><p>Yes. Hard water from sprinkler lines and from water running down the siding leaves calcium deposits that bond to the glass. We work the deep calcium out with #0000 steel wool and finish with a pure-water rinse. It is priced when we see the windows, since it depends on how long the buildup has been there.</p></details>
       <details><summary>Do I need to be home?</summary><p>For exterior-only cleanings, usually not, as long as we can reach the windows. For interior work, someone needs to be home to let us in.</p></details>
       <details><summary>How do I get a price?</summary><p>Call or text (463) 234-9179 with your address and what you'd like cleaned. We'll get back to you with a clear price.</p></details>
     </div>
