@@ -1244,8 +1244,8 @@ body.fish .contact-band::before{background:linear-gradient(100deg,rgba(24,22,16,
       <p>Here's what we charge per pane. Use the estimator below to see a price range for your home, then text it to us and we'll confirm the exact price.</p>
     </div>
     <div class="prices">
-      <article><span class="pk">Window cleaning</span><h3>Outside only</h3><div class="pp">$6–$8 <small>per pane</small></div></article>
-      <article><span class="pk">Window cleaning</span><h3>Inside and outside</h3><div class="pp">$12–$14 <small>per pane</small></div></article>
+      <article><span class="pk">Window cleaning</span><h3>Outside only</h3><div class="pp">$8–$10 <small>per pane</small></div></article>
+      <article><span class="pk">Window cleaning</span><h3>Inside and outside</h3><div class="pp">$14–$18 <small>per pane</small></div></article>
     </div>
     <p class="pnote">Screens, very dirty tracks and hard water removal are extra and priced when we see the windows.</p>
     <div class="q">
@@ -1254,8 +1254,8 @@ body.fish .contact-band::before{background:linear-gradient(100deg,rgba(24,22,16,
           <legend>Window cleaning</legend>
           <div class="qrow"><span class="ql">What should we clean?</span>
             <div class="qseg" role="group" aria-label="Inside or outside">
-              <button type="button" data-side="ext" aria-pressed="true"><b>Outside only</b><span>$6 to $8 per pane</span></button>
-              <button type="button" data-side="both" aria-pressed="false"><b>Inside and outside</b><span>$12 to $14 per pane</span></button>
+              <button type="button" data-side="ext" aria-pressed="true"><b>Outside only</b><span>$8 to $10 per pane</span></button>
+              <button type="button" data-side="both" aria-pressed="false"><b>Inside and outside</b><span>$14 to $18 per pane</span></button>
             </div></div>
           <div class="qrow"><label class="ql" for="qPanes">How many panes of glass?</label>
             <div class="qnum"><button type="button" data-step="qPanes" data-d="-1" aria-label="Fewer panes">−</button><input id="qPanes" type="number" inputmode="numeric" min="0" max="500" value="30"><button type="button" data-step="qPanes" data-d="1" aria-label="More panes">+</button></div>
@@ -1532,7 +1532,7 @@ body.fish .contact-band::before{background:linear-gradient(100deg,rgba(24,22,16,
 <script>
 (function(){
   const $=id=>document.getElementById(id); if(!$('qTotal')) return;
-  const R={ext:[6,8],both:[12,14],foot:[6,8],bush:[25,50],tree:[100,300]};
+  const R={ext:[8,10],both:[14,18],foot:[6,8],bush:[25,50],tree:[100,300]};
   let svc='win', side='ext';
   const n=id=>Math.max(0,Math.min(+$(id).max||9999,Math.round(+$(id).value||0)));
   const money=v=>'$'+v.toLocaleString('en-US');
