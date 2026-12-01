@@ -1235,6 +1235,16 @@ h1,h2,h3{text-wrap:balance}
 /* 'gleams' starts blue, squeegee wipes it white */
 .gD{color:transparent;text-shadow:none;background:linear-gradient(180deg,#1f6fc4,#5aaeea 60%,#8fcdf6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .gD::before{background:none;-webkit-text-fill-color:#fff;color:#fff;-webkit-text-stroke:1.5px #5aaeea;paint-order:stroke fill;text-shadow:0 0 14px rgba(90,174,234,.85),0 0 2px rgba(31,111,196,.6);filter:none}
+
+/* 'gleams.' is a window: squeegee cleans the pane */
+.gwin{position:relative;display:inline-block;isolation:isolate;padding:0 .14em .04em;margin:0 .02em;border-radius:.07em;border:.055em solid #fff;box-shadow:0 0 0 1.5px #c9d8e6,0 .14em .34em -.08em rgba(31,111,196,.45);line-height:1.05;vertical-align:baseline}
+.gwin::before,.gwin::after{content:"";position:absolute;inset:0;border-radius:.03em;z-index:-1}
+.gwin::before{background:radial-gradient(circle at 20% 70%,rgba(255,255,255,.55) 0 .05em,transparent .08em),radial-gradient(circle at 70% 30%,rgba(255,255,255,.5) 0 .04em,transparent .07em),radial-gradient(circle at 45% 85%,rgba(255,255,255,.45) 0 .05em,transparent .08em),linear-gradient(160deg,#d6dde3,#c3ccd4 55%,#d9dfe4)}
+.gwin::after{background:linear-gradient(115deg,transparent 26%,rgba(255,255,255,.55) 33%,transparent 40%,transparent 62%,rgba(255,255,255,.3) 66%,transparent 70%),linear-gradient(170deg,#2f8fd0 0%,#5aaeea 55%,#a9dcff 100%);clip-path:inset(0 100% 0 0);animation:wipe 9s cubic-bezier(.5,0,.3,1) infinite}
+.gwin .gD{color:transparent;background:linear-gradient(180deg,#1f6fc4,#2f8fd0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.gwin .gD::before{-webkit-text-stroke:0;text-shadow:0 .03em .08em rgba(15,42,71,.35)}
+.gwin .gD::after{display:none}
+.gwin .sq{position:absolute;top:50%;left:0;width:.52em;height:1em;margin-top:-.5em;z-index:2;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 110'><defs><linearGradient id='m' x1='0' x2='1'><stop offset='0' stop-color='%23d9dee4'/><stop offset='.5' stop-color='%23ffffff'/><stop offset='1' stop-color='%238f98a3'/></linearGradient><linearGradient id='h' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='%23ffd35c'/><stop offset='1' stop-color='%23e8a51a'/></linearGradient></defs><path d='M40 50 L9 86' stroke='url(%23h)' stroke-width='11' stroke-linecap='round'/><path d='M22 71 L12 83' stroke='%2322252a' stroke-opacity='.25' stroke-width='11' stroke-linecap='round'/><rect x='36' y='3' width='12' height='104' rx='4' fill='url(%23m)' stroke='%237c858f' stroke-width='1.2'/><rect x='47' y='1' width='7' height='108' rx='3' fill='%2322252a'/><circle cx='40' cy='50' r='5' fill='%237c858f'/></svg>") right center/contain no-repeat;transform:translateX(-86%) rotate(-4deg);filter:drop-shadow(0 6px 8px rgba(31,111,196,.35));animation:bar 9s cubic-bezier(.5,0,.3,1) infinite}
 </style>
 </head>
 <body>
@@ -1267,7 +1277,7 @@ h1,h2,h3{text-wrap:balance}
 <div class="bubbles" aria-hidden="true"><i style="--x:4%;--s:22px;--d:14s;--dl:-2s"></i><i style="--x:11%;--s:12px;--d:11s;--dl:-7s"></i><i style="--x:19%;--s:30px;--d:17s;--dl:-11s"></i><i style="--x:28%;--s:14px;--d:12s;--dl:-4s"></i><i style="--x:39%;--s:20px;--d:15s;--dl:-9s"></i><i style="--x:50%;--s:11px;--d:10s;--dl:-1s"></i><i style="--x:58%;--s:26px;--d:16s;--dl:-13s"></i><i style="--x:67%;--s:15px;--d:12s;--dl:-6s"></i><i style="--x:76%;--s:34px;--d:18s;--dl:-3s"></i><i style="--x:84%;--s:13px;--d:11s;--dl:-8s"></i><i style="--x:91%;--s:24px;--d:15s;--dl:-12s"></i><i style="--x:97%;--s:16px;--d:13s;--dl:-5s"></i></div>
   <div class="wrap">
     <div class="eyebrow">Pure-water window cleaning</div>
-    <h1 aria-label="Glass that gleams. Views that sparkle."><span aria-hidden="true"><span class="gl1">Glass that <span class="gD" data-t="gleams.">gleams.</span></span><br><span class="rot"><span>Views that sparkle.</span><span>Homes that shine.</span><span>Streak-free, always.</span></span></span></h1>
+    <h1 aria-label="Glass that gleams. Views that sparkle."><span aria-hidden="true"><span class="gl1">Glass that <span class="gwin"><span class="gD" data-t="gleams.">gleams.</span><i class="sq" aria-hidden="true"></i></span></span><br><span class="rot"><span>Views that sparkle.</span><span>Homes that shine.</span><span>Streak-free, always.</span></span></span></h1>
     <p class="lede">Lumen Exteriors, keeping homes bright in Fishers, Noblesville, Carmel, Westfield, Zionsville and nearby.</p>
     <div class="hero-ctas">
       <a class="btn btn-led" href="tel:+14632349179">Call or text (463) 234-9179</a>
