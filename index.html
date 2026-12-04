@@ -1247,11 +1247,14 @@ h1,h2,h3{text-wrap:balance}
 @media (max-width:560px){.trust{gap:8px 14px}.trust li{font-size:.86rem}.trust svg{width:18px;height:18px}}
 
 /* drone video behind the homepage header */
-.hero3{background:#eaf5fe}
+.hero3{background:#14263b}
 .herovid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;pointer-events:none}
-.herodim{position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.74) 0%,rgba(244,250,255,.66) 45%,rgba(255,255,255,.86) 82%,#fff 100%)}
-.hero3::before,.hero3::after{opacity:.55}
-.hero3 .trust li{text-shadow:0 1px 0 rgba(255,255,255,.8)}
+.herodim{position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(10,20,34,.58) 0%,rgba(10,20,34,.40) 55%,rgba(10,20,34,.55) 100%)}
+.hero3::before,.hero3::after{display:none}
+.hero3 h1,.hero3 h1 .rot,.hero3 .rot span,.hero3 .hero-lede,.hero3 .trust li{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero3 .trust li{text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero3 .gD{text-shadow:none}
+.hero3 .btn-ghost{background:rgba(255,255,255,.95)}
 </style>
 </head>
 <body>
@@ -1727,7 +1730,7 @@ h1,h2,h3{text-wrap:balance}
   lb.addEventListener('click',e=>{ if(e.target===lb) close(); });
   addEventListener('keydown',e=>{ if(!lb.classList.contains('open')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(i-1); if(e.key==='ArrowRight') show(i+1); });
   let sx=null; lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true}); lb.addEventListener('touchend',e=>{ if(sx==null) return; const d=e.changedTouches[0].clientX-sx; if(Math.abs(d)>50) show(i+(d<0?1:-1)); sx=null; });
-  if(reduce) document.querySelectorAll('video[autoplay]').forEach(v=>{ v.removeAttribute('autoplay'); v.pause(); });
+  if(reduce) document.querySelectorAll('video[autoplay]:not(.herovid)').forEach(v=>{ v.removeAttribute('autoplay'); v.pause(); });
 
   // ---------- reveals ----------
   if('IntersectionObserver' in window){
@@ -1859,6 +1862,11 @@ h1,h2,h3{text-wrap:balance}
     });
   });
 })();
+</script>
+<script>
+(function(){var v=document.querySelector('.herovid');if(!v)return;v.muted=true;function go(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+if(v.readyState>=2)go();else v.addEventListener('canplay',go,{once:true});
+document.addEventListener('touchstart',go,{once:true,passive:true});document.addEventListener('visibilitychange',function(){if(!document.hidden)go();});})();
 </script>
 </body>
 </html>
