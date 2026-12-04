@@ -1470,7 +1470,7 @@ h1,h2,h3{text-wrap:balance}
         <ul class="qlines" id="qLines"></ul>
         <p class="qnote" id="qNote"></p>
         <a class="btn btn-led" id="qSms" href="sms:+14632349179">Text us this estimate</a>
-        <a class="btn btn-ghost" id="qMail" href="mailto:lumenexteriorsllc@gmail.com">Email it instead</a>
+        <a class="btn btn-ghost" id="qMail" href="mailto:jack@lumenexteriorsllc.com">Email it instead</a>
         <p class="qfine">This is an estimate, not a final price. We confirm the exact price after we see your home. Call or text (463) 234-9179.</p>
       </aside>
     </div>
@@ -1592,8 +1592,8 @@ h1,h2,h3{text-wrap:balance}
         <div class="acts"><a class="mini" href="sms:+14632349179">Text</a><button class="mini" data-copy="(463) 234-9179">Copy</button></div>
       </div>
       <div class="ccard">
-        <div><div class="k">Email</div><div class="v"><a href="mailto:lumenexteriorsllc@gmail.com">lumenexteriorsllc@gmail.com</a></div></div>
-        <div class="acts"><button class="mini" data-copy="lumenexteriorsllc@gmail.com">Copy</button></div>
+        <div><div class="k">Email</div><div class="v"><a href="mailto:jack@lumenexteriorsllc.com">jack@lumenexteriorsllc.com</a></div></div>
+        <div class="acts"><button class="mini" data-copy="jack@lumenexteriorsllc.com">Copy</button></div>
       </div>
     </div>
   </div>
@@ -1750,7 +1750,7 @@ h1,h2,h3{text-wrap:balance}
     $('qNote').textContent = extras.length? 'Plus '+extras.join(', ')+', priced when we see the windows.' : '';
     const body='Hi Lumen Exteriors! I used the quote estimator on your website.\n\n'+txt.join('\n')+(extras.length?'\nExtras: '+extras.join(', '):'')+'\n\nEstimate: '+(hi?range(lo,hi):'not sure yet')+'\n\nMy name: \nMy address: ';
     $('qSms').href='sms:+14632349179?&body='+encodeURIComponent(body);
-    $('qMail').href='mailto:lumenexteriorsllc@gmail.com?subject='+encodeURIComponent('Quote request from the website')+'&body='+encodeURIComponent(body);
+    $('qMail').href='mailto:jack@lumenexteriorsllc.com?subject='+encodeURIComponent('Quote request from the website')+'&body='+encodeURIComponent(body);
   }
   document.querySelectorAll('.qtabs button').forEach(b=>b.addEventListener('click',()=>{ svc=b.dataset.svc; document.querySelectorAll('.qtabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b))); $('qWin').hidden=svc==='xmas'; $('qXmas').hidden=svc==='win'; calc(); }));
   document.querySelectorAll('.qseg button').forEach(b=>b.addEventListener('click',()=>{ side=b.dataset.side; document.querySelectorAll('.qseg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b))); calc(); }));
