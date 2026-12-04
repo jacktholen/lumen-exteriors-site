@@ -1255,6 +1255,28 @@ h1,h2,h3{text-wrap:balance}
 .hero3 .trust li{text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .hero3 .gD{text-shadow:none}
 .hero3 .btn-ghost{background:rgba(255,255,255,.95)}
+
+/* request form */
+.rq{max-width:880px;margin:0 auto;background:#fff;border:1px solid #e3edf5;border-radius:24px;padding:clamp(18px,3vw,32px);box-shadow:0 40px 80px -64px rgba(31,111,196,.6)}
+.rq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.rf{display:grid;gap:6px;margin:0;min-width:0}
+.rf.wide,.rf.rx{grid-column:1/-1}
+.rf span,.rx legend{font-weight:700;font-size:.92rem;color:var(--ink)}
+.rf b{color:#c2410c}
+.rf input,.rf select,.rf textarea{font:inherit;font-size:16px;width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:48px}
+.rf textarea{resize:vertical}
+.rf input:focus,.rf select:focus,.rf textarea:focus{outline:none;border-color:var(--sky2);box-shadow:0 0 0 3px rgba(90,174,234,.25)}
+.rf input.bad{border-color:#c2410c}
+.rx{border:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px}
+.rx legend{margin-bottom:6px;padding:0;width:100%}
+.rx label{display:flex;align-items:center;gap:8px;padding:0 16px;height:46px;line-height:1;border-radius:999px;border:1.5px solid var(--line);font-weight:600;cursor:pointer}
+.rx label:has(input:checked){border-color:var(--led);background:#fff8e1}
+.rx input{width:18px;height:18px;accent-color:#e8a51a}
+.rq-err{margin:14px 0 0;color:#c2410c;font-weight:700}
+.rq-send{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.rq-send .btn{flex:1 1 200px;justify-content:center}
+.rq-fine{margin:12px 0 0;font-size:.9rem;color:var(--muted)}
+@media (max-width:640px){.rq-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1275,6 +1297,7 @@ h1,h2,h3{text-wrap:balance}
       <li><a href="#seasons">When to clean</a></li>
       <li><a href="#plans">Plans</a></li>
       <li><a href="#quote">Prices and quote</a></li>
+      <li><a href="#request">Request a cleaning</a></li>
       <li><a href="#work">Our work</a></li>
       <li><a href="#about">About</a></li>
     </ul>
@@ -1497,6 +1520,40 @@ h1,h2,h3{text-wrap:balance}
         <p class="qfine">This is an estimate, not a final price. We confirm the exact price after we see your home. Call or text (463) 234-9179.</p>
       </aside>
     </div>
+  </div>
+</section>
+
+<section id="request" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Request a cleaning</div>
+      <h2>Pick your dates, we'll confirm</h2>
+      <p>Fill this in and send it by text or email. Jack will reply with your exact price and confirm a date. Nothing is booked until you say yes.</p>
+    </div>
+    <form class="rq" id="rqForm" novalidate>
+      <div class="rq-grid">
+        <label class="rf"><span>Your name <b>*</b></span><input id="rqName" name="name" autocomplete="name" required></label>
+        <label class="rf"><span>Phone <b>*</b></span><input id="rqPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label class="rf wide"><span>Street address and town <b>*</b></span><input id="rqAddr" name="address" autocomplete="street-address" placeholder="123 Main St, Fishers" required></label>
+        <label class="rf"><span>What to clean</span><select id="rqWhat"><option>Outside only</option><option>Inside and outside</option><option>Not sure yet</option></select></label>
+        <label class="rf"><span>About how many panes?</span><input id="rqPanes" type="number" min="1" inputmode="numeric" placeholder="Optional"></label>
+        <label class="rf"><span>How often</span><select id="rqPlan"><option>One-time cleaning</option><option>Quarterly plan (4 a year)</option><option>Tri-annual plan (3 a year)</option><option>Bi-annual plan (2 a year)</option><option>Not sure yet</option></select></label>
+        <fieldset class="rf rx"><legend>Extras</legend>
+          <label><input type="checkbox" value="Screen cleaning"> Screens</label>
+          <label><input type="checkbox" value="Track detailing"> Tracks</label>
+          <label><input type="checkbox" value="Hard water stain removal"> Hard water stains</label>
+        </fieldset>
+        <label class="rf"><span>First choice date</span><input id="rqD1" type="date"></label>
+        <label class="rf"><span>Second choice date</span><input id="rqD2" type="date"></label>
+        <label class="rf wide"><span>Anything else?</span><textarea id="rqNote" rows="3" placeholder="Gate code, dog in the yard, best time to reach you..."></textarea></label>
+      </div>
+      <p class="rq-err" id="rqErr" role="alert" hidden>Please add your name, phone and address.</p>
+      <div class="rq-send">
+        <button type="submit" class="btn btn-led" data-via="sms">Send by text</button>
+        <button type="submit" class="btn btn-ghost" data-via="mail">Send by email</button>
+      </div>
+      <p class="rq-fine">This opens your texting or email app with everything filled in. Just press send. Or text (463) 234-9179 directly.</p>
+    </form>
   </div>
 </section>
 
@@ -1867,6 +1924,32 @@ h1,h2,h3{text-wrap:balance}
 (function(){var v=document.querySelector('.herovid');if(!v)return;v.muted=true;function go(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
 if(v.readyState>=2)go();else v.addEventListener('canplay',go,{once:true});
 document.addEventListener('touchstart',go,{once:true,passive:true});document.addEventListener('visibilitychange',function(){if(!document.hidden)go();});})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('rqForm'); if(!f) return; var via='sms';
+  f.querySelectorAll('[data-via]').forEach(function(b){ b.addEventListener('click',function(){ via=b.dataset.via; }); });
+  function v(id){ var e=document.getElementById(id); return e?e.value.trim():''; }
+  function nice(d){ if(!d) return ''; var p=d.split('-'); var dt=new Date(+p[0],+p[1]-1,+p[2]); return dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}); }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var req=['rqName','rqPhone','rqAddr'], miss=false;
+    req.forEach(function(id){ var el=document.getElementById(id); var bad=!el.value.trim(); el.classList.toggle('bad',bad); if(bad) miss=true; });
+    document.getElementById('rqErr').hidden=!miss; if(miss){ document.getElementById(req.find(function(id){return !v(id);})).focus(); return; }
+    var ex=[].slice.call(f.querySelectorAll('.rx input:checked')).map(function(c){return c.value;});
+    var L=['Hi Lumen Exteriors! I would like to request a window cleaning.','','Name: '+v('rqName'),'Phone: '+v('rqPhone'),'Address: '+v('rqAddr'),'What to clean: '+v('rqWhat')];
+    if(v('rqPanes')) L.push('About '+v('rqPanes')+' panes');
+    L.push('How often: '+v('rqPlan'));
+    if(ex.length) L.push('Extras: '+ex.join(', '));
+    var d=[nice(v('rqD1')),nice(v('rqD2'))].filter(Boolean); if(d.length) L.push('Dates that work: '+d.join(' or '));
+    if(v('rqNote')) L.push('Notes: '+v('rqNote'));
+    var body=L.join('\n');
+    if(via==='mail') location.href='mailto:jack@lumenexteriorsllc.com?subject='+encodeURIComponent('Window cleaning request - '+v('rqName'))+'&body='+encodeURIComponent(body);
+    else location.href='sms:+14632349179?&body='+encodeURIComponent(body);
+  });
+  var t=new Date(), m=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+  ['rqD1','rqD2'].forEach(function(id){ var el=document.getElementById(id); if(el) el.min=m; });
+})();
 </script>
 </body>
 </html>
