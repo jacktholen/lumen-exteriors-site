@@ -1245,6 +1245,13 @@ h1,h2,h3{text-wrap:balance}
 .trust li:nth-child(2) svg{background:var(--skyl);color:var(--sky)}
 .trust li:nth-child(3) svg{background:var(--warm);color:var(--deepamber)}
 @media (max-width:560px){.trust{gap:8px 14px}.trust li{font-size:.86rem}.trust svg{width:18px;height:18px}}
+
+/* drone video behind the homepage header */
+.hero3{background:#eaf5fe}
+.herovid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;pointer-events:none}
+.herodim{position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.74) 0%,rgba(244,250,255,.66) 45%,rgba(255,255,255,.86) 82%,#fff 100%)}
+.hero3::before,.hero3::after{opacity:.55}
+.hero3 .trust li{text-shadow:0 1px 0 rgba(255,255,255,.8)}
 </style>
 </head>
 <body>
@@ -1274,6 +1281,7 @@ h1,h2,h3{text-wrap:balance}
 </nav>
 
 <header class="hero3" id="top">
+<video class="herovid" src="work/hero-bg.mp4" poster="work/hero-bg-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video><div class="herodim" aria-hidden="true"></div>
 <div class="bubbles" aria-hidden="true"><i style="--x:4%;--s:22px;--d:14s;--dl:-2s"></i><i style="--x:11%;--s:12px;--d:11s;--dl:-7s"></i><i style="--x:19%;--s:30px;--d:17s;--dl:-11s"></i><i style="--x:28%;--s:14px;--d:12s;--dl:-4s"></i><i style="--x:39%;--s:20px;--d:15s;--dl:-9s"></i><i style="--x:50%;--s:11px;--d:10s;--dl:-1s"></i><i style="--x:58%;--s:26px;--d:16s;--dl:-13s"></i><i style="--x:67%;--s:15px;--d:12s;--dl:-6s"></i><i style="--x:76%;--s:34px;--d:18s;--dl:-3s"></i><i style="--x:84%;--s:13px;--d:11s;--dl:-8s"></i><i style="--x:91%;--s:24px;--d:15s;--dl:-12s"></i><i style="--x:97%;--s:16px;--d:13s;--dl:-5s"></i></div>
   <div class="wrap">
     <div class="eyebrow">Pure-water window cleaning</div>
@@ -1422,10 +1430,10 @@ h1,h2,h3{text-wrap:balance}
 </section>
 
 <section id="watch" style="padding-top:0">
-<style>#watch .cine::after{display:none}</style>
   <div class="wrap">
     <div class="cine">
-      <video width="1280" height="720" src="work/drone-reel.mp4" poster="work/drone-reel-poster.jpg" muted loop playsinline preload="none" data-auto aria-label="Drone footage of Jack cleaning the windows and solar panels of a large home with the pure-water pole"></video>
+      <video width="1280" height="720" src="work/pole-reel.mp4" poster="work/pole-reel-poster.jpg" muted loop playsinline preload="none" data-auto aria-label="Jack cleaning a two-story window wall from the ground with the pure-water pole"></video>
+      <div class="cine-cap"><div class="eyebrow">On the job</div><h2>Two stories up, feet on the ground</h2><p>Jack cleaning a two-story window wall with the pure-water pole. No ladder, no lift.</p></div>
     </div>
   </div>
 </section>
